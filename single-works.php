@@ -9,7 +9,7 @@
                     <div class="W-first-content">
                         <h2 class="works-datail-title"><?php the_title(); ?></h2>
                         <div class="back-page">
-                            <a href="<?php echo get_post_type_archive_link('works'); ?>">Back Page ></a>
+                            <a href="<?php echo get_post_type_archive_link('works'); ?>">Back Workspage ></a>
                         </div>
                     </div>
                     <div class="W-second-content">
